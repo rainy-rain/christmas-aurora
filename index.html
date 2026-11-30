@@ -106,6 +106,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 @media(max-width:700px){header,footer{min-height:52px}.stage{min-height:clamp(590px,calc(100svh - 104px),760px);padding-top:28px;padding-bottom:18px}.date{font-size:9px;letter-spacing:.13em}.scene-note{display:none}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .heading{position:relative;isolation:isolate}.heading::after{content:'';display:block;width:min(58%,280px);height:1px;margin:11px auto 0;background:linear-gradient(90deg,transparent,#e8e8e8a0 42%,#ffffff 50%,#e8e8e8a0 58%,transparent);transform:scaleX(var(--rule,1));opacity:calc(var(--rule,1)*.64)}
 .word,.recipient,.kicker{display:inline-block;opacity:var(--p,1);translate:0 calc((1 - var(--p,1))*12px)}.kicker{display:block;--p:var(--kicker,1)}.word{--p:var(--first,1)}.word+.word{--p:var(--second,1)}.recipient{--p:var(--name,1);text-shadow:0 0 22px #ffffff6c}
+.heading .recipient{font-size:.94em}
+@media(max-width:380px){.heading h1{font-size:clamp(25px,8.2vw,31px)}}
 </style>
 </head>
 <body>
